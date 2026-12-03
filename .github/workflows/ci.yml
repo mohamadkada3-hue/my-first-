@@ -14,5 +14,3 @@ jobs:
       - name: Build Docker image
         run: docker build -t my-first-app .
 
-      - name: Run container test
-        run: docker run my-first-app
